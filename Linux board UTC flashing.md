@@ -139,7 +139,7 @@ You should see a “usb-katapult_…” device there. If you don’t, then doubl
 
 Press Ctrl+X to save the can0 file.
 
-The “allow-hotplug” helps the CAN nodes come back online when doing a “firmware_restart” within Klipper. “bitrate” dictates the speed at which your CAN network runs at. Kevin O’Connor (of Klipper fame) recommends a 1M speed for this to help with high-bandwidth and timing-critical operations (ADXL Shaper calibration and mesh probing for example). To complement a high bitrate, setting a high transmit queue length “txqueuelen” of 1024 helps minimise “Timer too close” errors.
+The “allow-hotplug” helps the CAN nodes come back online when doing a “firmware_restart” within Klipper. “bitrate” dictates the speed at which your CAN network runs at. Kevin O’Connor (of Klipper fame) recommends a 1M speed for this to help with high-bandwidth and timing-critical operations (ADXL Shaper calibration and mesh probing for example). To complement a high bitrate, setting a high transmit queue length “txqueuelen” of 128 helps minimise “Timer too close” errors.
 
 Once the can0 file is created just reboot the Pi with a sudo reboot.
 
